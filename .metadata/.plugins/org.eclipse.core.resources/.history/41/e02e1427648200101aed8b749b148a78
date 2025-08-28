@@ -1,0 +1,6 @@
+Feature:  To verify High level Functionality 
+Scenario:  To Verify Login with valid Credential 
+Given user is on login page 
+When User Enter Valid Username and Valid Password 
+And Click on login button 
+Then User should navigate on next page 
